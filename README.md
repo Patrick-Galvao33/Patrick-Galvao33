@@ -33,9 +33,11 @@ Atualmente, aprimoro minha lógica de programação e estudo boas práticas, est
   <img alt="HTML5" title="HTML5" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img alt="CSS3" title="CSS3" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
   <img alt="C++" title="C++" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
+  <img alt="Rust" title="Rust" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" />
   <img alt="RStudio" title="RStudio" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" />
   <img alt="Java" title="Java" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
   <img alt="Python" title="Python" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img alt="SQL" title="SQL" height="36" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
 </p>
 
 ---
