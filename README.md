@@ -1,4 +1,4 @@
-# Patrick Galvão 👋
+# 🦁 Patrick Galvão
 
 **Estudante de Engenharia de Software | Foco em desenvolvimento back-end**
 
