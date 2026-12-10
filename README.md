@@ -2,6 +2,8 @@
 
 **Estudante de Engenharia de Software | Foco em desenvolvimento back-end**
 
+Tenho 21 anos e sou do Brasil.
+
 Sou estudante de Engenharia de Software no Brasil e estou direcionando meus estudos para o desenvolvimento back-end. Tenho interesse em entender como os softwares funcionam por dentro, inclusive por meio da engenharia reversa, e em construir sistemas organizados, seguros e eficientes.
 
 Atualmente, aprimoro minha lógica de programação e estudo boas práticas, estruturas de dados, segurança e desempenho. Busco evoluir tecnicamente e contribuir com projetos desafiadores.
